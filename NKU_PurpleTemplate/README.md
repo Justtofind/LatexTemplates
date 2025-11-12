@@ -11,6 +11,6 @@
 * `main.tex`文件为运行文件，存放主体latex代码
 ## 模版使用方法
 * 下载`NKU_Blue.zip`文件，解压之后打开`main.tex`文件（推荐使用overleaf打开），修改运行即可。
-* 注：请使用`XLatex`进行编译，避免不兼容报错
+* 注：请使用`XeLatex`进行编译，避免不兼容报错
 ## 感谢
 本模版改编自overleaf上的开源模版[Overleaf (ifes-beamer - v1.0.0)](https://www.overleaf.com/latex/templates/presentation-template/fzswgwtncpcg)。保留了基本的排版结构。
